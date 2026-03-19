@@ -48,7 +48,7 @@ export function About() {
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
           <h1 className="text-5xl md:text-6xl mb-6">About Us</h1>
           <p className="text-xl md:text-2xl text-slate-200">
-            Building trust, quality, and excellence since 2001
+            Building trust, quality, and excellence since 2022
           </p>
         </div>
       </section>
